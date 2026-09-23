@@ -67,7 +67,12 @@ const FICHES = [
 
   // ===== AJOUTEZ VOS FICHES CI-DESSOUS =====
 
-
+  {
+    titre: "Manger à midi",
+    categorie: "Survie",
+    texte: "Manger à midi est important pour rester concentré et productif tout au long de la journée. Prenez le temps de faire une pause et de vous nourrir correctement.",
+    auteur: "Abdelkrim Abdelkrim"
+  },
   // ===== FIN DE VOS FICHES =====
 
 ];
