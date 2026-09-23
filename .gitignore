@@ -6,11 +6,11 @@
 .DS_Store
 Thumbs.db
 desktop.ini
+notes.txt
 
 # Fichiers temporaires des éditeurs
 *~
 *.swp
 .vscode/
 .idea/
-
 # ===== AJOUTEZ VOS FICHIERS À IGNORER CI-DESSOUS =====
