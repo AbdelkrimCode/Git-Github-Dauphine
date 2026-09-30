@@ -51,11 +51,11 @@ Consultez le [mur des pannes](https://liliasfaxi.github.io/git-tp-dauphine/panne
 ## Ce qu'il reste à faire
 
 - [x] Mettre le projet en ligne
-- [ ] Ajouter mes fiches
-- [ ] Personnaliser les couleurs
-- [ ] Déployer le site
+- [x] Ajouter mes fiches
+- [x] Personnaliser les couleurs
+- [x] Déployer le site
 
 ## Liens utiles
 
-- [Le site des TP](https://AbdelkrimCode.github.io/git-tp-dauphine/)
+- [Le site des TP](https://abdelkrimcode.github.io/Git-Github-Dauphine/)
 - [La documentation de Git](https://git-scm.com/doc)
