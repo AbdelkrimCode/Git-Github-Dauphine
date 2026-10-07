@@ -73,6 +73,13 @@ const FICHES = [
     texte: "Manger à midi est important pour rester concentré et productif tout au long de la journée. Prenez le temps de faire une pause et de vous nourrir correctement.",
     auteur: "Abdelkrim Abdelkrim"
   },
+
+  {
+    titre: "Github",
+    categorie: "Cours",
+    texte: "Assister au cours!",
+    auteur: "Abdelkrim Abdelkrim"
+  },
   // ===== FIN DE VOS FICHES =====
 
 ];
