@@ -39,6 +39,7 @@ Ajoutez votre ligne à la fin de cette liste, en respectant le format.
 
 <!-- ===== AJOUTEZ VOTRE NOM CI-DESSOUS ===== -->
 - Abdelkrim Abdelkrim — étudiant
+- Mohamed Aziz Ouni — étudiant
 
 <!-- ===== FIN DES CONTRIBUTEURS ===== -->
 ```
