@@ -80,6 +80,13 @@ const FICHES = [
     texte: "Assister au cours!",
     auteur: "Abdelkrim Abdelkrim"
   },
+  {
+    titre: "pause",
+    categorie: "cafe",
+    texte: "cigarette",
+    auteur: "mootaz bk"
+  },
+
   // ===== FIN DE VOS FICHES =====
 
 ];
