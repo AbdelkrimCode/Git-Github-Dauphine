@@ -41,7 +41,12 @@ const FICHES = [
     texte: "Réviser l'Algèbre",
     auteur: "Abdelkrim"
   },
-
+  {
+    titre: "Github",
+    categorie: "Études",
+    texte: "Réviser le cours de Github",
+    auteur: "Abdelkrim"
+  },
   {
     titre: "Le distributeur du deuxième",
     categorie: "Vie pratique",
