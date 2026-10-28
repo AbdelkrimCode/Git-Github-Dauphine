@@ -53,6 +53,27 @@ const FICHES = [
     texte: "Il rend la monnaie. Celui du rez-de-chaussée, non. L'information vaut son pesant de pièces jaunes.",
     auteur: "L'équipe pédagogique"
   },
+ 
+{
+    titre: "taxi",
+    categorie: "transport",
+    texte: "sortez de la maison au plus tot pour trouver un taxi",
+    auteur: "mootaz"
+  },
+
+ {
+    titre: "l'Ardoise",
+    categorie: "bon plans",
+    texte: "mangez un makloub a restaurant l'ardoise",
+    auteur: "mootaz"
+  },
+
+ {
+    titre: "le respect mutuel",
+    categorie: "vie pratique",
+    texte: "respectez vos profs et vos camarades",
+    auteur: "mootaz"
+  },
 
   {
     titre: "Arriver avant 8h30",
@@ -100,6 +121,7 @@ const FICHES = [
   },
 
   // ===== AJOUTEZ VOS FICHES CI-DESSOUS =====
+
 
   {
     titre: "Manger à midi",
