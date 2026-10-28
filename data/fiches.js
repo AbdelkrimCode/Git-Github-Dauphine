@@ -55,7 +55,12 @@ const FICHES = [
     texte: "Ne pas vape en classe",
     auteur: "Aziz"
   },
-
+    {
+    titre: "Triche",
+    categorie: "Ethique",
+    texte: "Tricher est strictement interdit",
+    auteur: "Aziz"
+  },
   {
     titre: "Le premier rang n'est pas un piège",
     categorie: "Études",
