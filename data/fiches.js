@@ -29,7 +29,24 @@ const FICHES = [
     texte: "Silencieuse jusqu'à 16h, beaucoup moins après. Si vous avez un partiel à réviser, venez le matin.",
     auteur: "L'équipe pédagogique"
   },
-
+  {
+    titre: "Cours Analyse",
+    categorie: "Études",
+    texte: "Réviser le cours",
+    auteur: "Abdelkrim"
+  },
+  {
+    titre: "Cours Algèbre",
+    categorie: "Études",
+    texte: "Réviser l'Algèbre",
+    auteur: "Abdelkrim"
+  },
+  {
+    titre: "Github",
+    categorie: "Études",
+    texte: "Réviser le cours de Github",
+    auteur: "Abdelkrim"
+  },
   {
     titre: "Le distributeur du deuxième",
     categorie: "Vie pratique",
