@@ -43,6 +43,18 @@ const FICHES = [
     texte: "Entre 8h30 et 9h, le trajet double de durée. Partir vingt minutes plus tôt vous en fait gagner quarante.",
     auteur: "L'équipe pédagogique"
   },
+    {
+    titre: "Telephone",
+    categorie: "Assiduité",
+    texte: "Il ne faut pas utiliser son téléphone en classe",
+    auteur: "Aziz"
+  },
+    {
+    titre: "Vape",
+    categorie: "Respect",
+    texte: "Ne pas vape en classe",
+    auteur: "Aziz"
+  },
 
   {
     titre: "Le premier rang n'est pas un piège",
