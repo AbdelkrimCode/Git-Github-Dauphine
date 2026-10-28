@@ -51,6 +51,13 @@ const FICHES = [
     auteur: "mootaz"
   },
 
+ {
+    titre: "le respect mutuel",
+    categorie: "vie pratique",
+    texte: "respectez vos profs et vos camarades",
+    auteur: "mootaz"
+  },
+
   {
     titre: "Arriver avant 8h30",
     categorie: "Transport",
