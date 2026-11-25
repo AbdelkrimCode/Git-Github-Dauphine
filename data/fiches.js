@@ -148,6 +148,12 @@ const FICHES = [
     texte: "cigarette",
     auteur: "mootaz bk"
   },
+  {
+    titre:"Administration",
+    categorie:"aide",
+    texte:"recuperez vos docs",
+    auteur:"Aziz Ouni"
+  },
 
   // ===== FIN DE VOS FICHES =====
 
