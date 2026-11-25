@@ -22,6 +22,12 @@
    ============================================================= */
 
 const FICHES = [
+  {
+    titre: "WOOCLAP",
+    categorie: "Cours",
+    texte: "Utiliser wooclap pour répondre aux questions du prof",
+    auteur: "Abdelkrim Abdelkrim"
+  },
 
   {
     titre: "La salle de travail du premier",
