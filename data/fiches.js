@@ -127,6 +127,12 @@ const FICHES = [
   },
 
   // ===== AJOUTEZ VOS FICHES CI-DESSOUS =====
+    {
+    titre: "Programmation",
+    categorie: "Études",
+    texte: "Apprendre Python",
+    auteur: "mootaz"
+  },
 
 
   {
