@@ -70,7 +70,7 @@ const FICHES = [
     titre: "Programmation",
     categorie: "Études",
     texte: "Apprendre Python",
-    auteur: "mootaze"
+    auteur: "mootaz"
   },
 
   {
