@@ -143,7 +143,7 @@ const FICHES = [
     auteur: "mootaz bk"
   },
   {
-    titre:"administration",
+    titre:"Administration",
     categorie:"aide",
     texte:"recuperez vos docs",
     auteur:"Aziz Ouni"
