@@ -111,6 +111,18 @@ const FICHES = [
     texte: "On y comprend mieux, on y pose plus de questions, et on y sort avec moins de choses à revoir le soir.",
     auteur: "L'équipe pédagogique"
   },
+  {
+    titre: "Refaire un exercice sans ses notes",
+    categorie: "Études",
+    texte: "Refaites un exercice du TD sans regarder la correction. Notez la première étape où vous bloquez pour savoir quoi revoir.",
+    auteur: "Oussema"
+  },
+  {
+    titre: "Vérifier un calcul sur un cas simple",
+    categorie: "Études",
+    texte: "Testez votre formule sur un exemple facile à calculer. Pour une identité entre polynômes, essayez x = 0 ou x = 1 pour repérer une erreur.",
+    auteur: "Oussema"
+  },
 
   {
     titre: "Manger sans se ruiner",
