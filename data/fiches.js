@@ -123,6 +123,12 @@ const FICHES = [
     texte: "Testez votre formule sur un exemple facile à calculer. Pour une identité entre polynômes, essayez x = 0 ou x = 1 pour repérer une erreur.",
     auteur: "Oussema"
   },
+  {
+    titre: "Préparer son sac la veille",
+    categorie: "Vie pratique",
+    texte: "Vérifiez votre emploi du temps et préparez le matériel du premier cours avant de vous coucher.",
+    auteur: "Oussema"
+  },
 
   {
     titre: "Manger sans se ruiner",
