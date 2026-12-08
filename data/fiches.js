@@ -42,6 +42,12 @@ const FICHES = [
     auteur: "Abdelkrim"
   },
   {
+    titre: "Bien préparer ses examens",
+    categorie: "Études",
+    texte: "Commencez à réviser au moins deux semaines avant, faites les anciens TD sans regarder la correction et dormez suffisamment la veille.",
+    auteur: "HICHEM"
+  },
+  {
     titre: "Cours Algèbre",
     categorie: "Études",
     texte: "Réviser l'Algèbre",
