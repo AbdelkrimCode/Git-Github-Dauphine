@@ -94,7 +94,7 @@ const FICHES = [
     auteur: "Aziz"
   },
     {
-    titre: "Vape",
+    titre: "Interdiction de Vapoter ou fumer dans les espaces de travail",
     categorie: "Respect",
     texte: "Ne pas vape en classe",
     auteur: "Aziz"
