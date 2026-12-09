@@ -42,12 +42,6 @@ const FICHES = [
     auteur: "Abdelkrim"
   },
   {
-    titre: "Bien préparer ses examens",
-    categorie: "Études",
-    texte: "Commencez à réviser au moins deux semaines avant, faites les anciens TD sans regarder la correction et dormez suffisamment la veille.",
-    auteur: "HICHEM"
-  },
-  {
     titre: "Cours Algèbre",
     categorie: "Études",
     texte: "Réviser l'Algèbre",
@@ -100,9 +94,9 @@ const FICHES = [
     auteur: "Aziz"
   },
     {
-    titre: "Interdiction de vapoter dans les salles de cours",
+    titre: "Vape",
     categorie: "Respect",
-    texte: "Ne pas vapoter en classe",
+    texte: "Ne pas vape en classe",
     auteur: "Aziz"
   },
     {
@@ -133,12 +127,6 @@ const FICHES = [
   },
 
   // ===== AJOUTEZ VOS FICHES CI-DESSOUS =====
-    {
-    titre: "Programmation",
-    categorie: "Études",
-    texte: "Apprendre Python",
-    auteur: "mootaz"
-  },
 
 
   {
@@ -166,7 +154,6 @@ const FICHES = [
     texte:"recuperez vos docs",
     auteur:"Aziz Ouni"
   },
-  Ajout d'une fiche sur l'importance de présence en classe"
 
   // ===== FIN DE VOS FICHES =====
 
