@@ -166,6 +166,7 @@ const FICHES = [
     texte:"recuperez vos docs",
     auteur:"Aziz Ouni"
   },
+  Ajout d'une fiche sur l'importance de présence en classe"
 
   // ===== FIN DE VOS FICHES =====
 
